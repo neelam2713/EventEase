@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Services | EventEase – Smart Event Planning &amp; Management</title>
+  <meta
+    name="description"
+    content="Explore EventEase's 6 signature event management services: Wedding Planning, Birthday Parties, Engagement Ceremonies, Anniversary Celebrations, Corporate Events, and Baby Showers."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div class="nav-backdrop" id="navBackdrop"></div>
+
+  <!-- Shared Header -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand" aria-label="EventEase Home">
+        <span class="brand-mark">E</span>
+        <span class="brand-text">
+          <span class="brand-name">EventEase</span>
+          <span class="brand-tagline">Smart Event Planning</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link active">Services</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="packages.html" class="nav-link">Packages</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="booking.html" class="btn btn-primary btn-sm nav-mobile-cta">Book Now</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch to dark mode">☾</button>
+        <a href="booking.html" class="btn btn-primary btn-sm btn-book-nav">Book Now</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Banner -->
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Our Services</span>
+        </nav>
+        <h1>Our Signature Services</h1>
+        <p>
+          Six thoughtfully curated planning experiences designed to bring warmth, elegance,
+          and seamless coordination to every milestone.
+        </p>
+        <span class="demo-note">✦ Click “View Details” on any service for inclusions &amp; direct booking</span>
+      </div>
+    </section>
+
+    <!-- 6 Service Cards Grid -->
+    <section class="section">
+      <div class="container">
+        <div class="grid grid-3">
+          <!-- 1. Wedding Planning -->
+          <article class="card reveal">
+            <div class="card-img-wrap">
+              <img
+                src="images/service-wedding.jpg"
+                alt="Opulent wedding ceremony mandap decorated with blush pink and ivory roses and gold arches"
+              />
+              <span class="card-badge-float">Signature</span>
+            </div>
+            <div class="card-body">
+              <h3>Wedding Planning</h3>
+              <p>
+                End-to-end styling, floral mandap design, vendor coordination, sangeet staging,
+                and warm guest hospitality for unforgettable wedding celebrations.
+              </p>
+              <div class="card-meta">
+                <span class="service-price">From ₹2,50,000*</span>
+                <button type="button" class="btn btn-primary btn-sm" data-service-id="wedding">
+                  View Details
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Birthday Parties -->
+          <article class="card reveal">
+            <div class="card-img-wrap">
+              <img
+                src="images/service-birthday.jpg"
+                alt="Chic milestone birthday party table with blush balloons, candles, and gold leaf cake"
+              />
+              <span class="card-badge-float">Celebration</span>
+            </div>
+            <div class="card-body">
+              <h3>Birthday Parties</h3>
+              <p>
+                Vibrant themes, organic balloon arches, designer dessert stations, music,
+                and curated entertainment crafted for joyful milestone birthdays.
+              </p>
+              <div class="card-meta">
+                <span class="service-price">From ₹45,000*</span>
+                <button type="button" class="btn btn-primary btn-sm" data-service-id="birthday">
+                  View Details
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Engagement Ceremonies -->
+          <article class="card reveal">
+            <div class="card-img-wrap">
+              <img
+                src="images/service-engagement.jpg"
+                alt="Romantic outdoor twilight engagement arch filled with blush peonies and glowing lanterns"
+              />
+              <span class="card-badge-float">Romantic</span>
+            </div>
+            <div class="card-body">
+              <h3>Engagement Ceremonies</h3>
+              <p>
+                Dreamy twilight arches, soft blush blooms, glowing lanterns, and bespoke ring
+                ceremony backdrops tailored around your love story.
+              </p>
+              <div class="card-meta">
+                <span class="service-price">From ₹95,000*</span>
+                <button type="button" class="btn btn-primary btn-sm" data-service-id="engagement">
+                  View Details
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Anniversary Celebrations -->
+          <article class="card reveal">
+            <div class="card-img-wrap">
+              <img
+                src="images/service-anniversary.jpg"
+                alt="Intimate candlelit anniversary dinner table beneath warm golden fairy lights"
+              />
+              <span class="card-badge-float">Timeless</span>
+            </div>
+            <div class="card-body">
+              <h3>Anniversary Celebrations</h3>
+              <p>
+                Candlelit courtyards, golden fairy lights, curated dining menus, and nostalgic
+                memory displays honoring every year together.
+              </p>
+              <div class="card-meta">
+                <span class="service-price">From ₹60,000*</span>
+                <button type="button" class="btn btn-primary btn-sm" data-service-id="anniversary">
+                  View Details
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Corporate Events -->
+          <article class="card reveal">
+            <div class="card-img-wrap">
+              <img
+                src="images/service-corporate.jpg"
+                alt="Corporate gala banquet hall with dark charcoal walls, gold uplighting, and modern stage"
+              />
+              <span class="card-badge-float">Executive</span>
+            </div>
+            <div class="card-body">
+              <h3>Corporate Events</h3>
+              <p>
+                Leadership summits, product launches, award nights, and annual galas executed
+                with sharp AV production, branding, and refined hospitality.
+              </p>
+              <div class="card-meta">
+                <span class="service-price">From ₹1,40,000*</span>
+                <button type="button" class="btn btn-primary btn-sm" data-service-id="corporate">
+                  View Details
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. Baby Showers -->
+          <article class="card reveal">
+            <div class="card-img-wrap">
+              <img
+                src="images/service-babyshower.jpg"
+                alt="Upscale pastel blush and ivory baby shower dessert display with macarons and roses"
+              />
+              <span class="card-badge-float">Pastel Charm</span>
+            </div>
+            <div class="card-body">
+              <h3>Baby Showers</h3>
+              <p>
+                Airy pastel balloon garlands, delicate macaron towers, cozy mom-to-be lounges,
+                and playful guest games crafted with tender care.
+              </p>
+              <div class="card-meta">
+                <span class="service-price">From ₹50,000*</span>
+                <button type="button" class="btn btn-primary btn-sm" data-service-id="babyshower">
+                  View Details
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="form-hint text-center mt-3">
+          *All starting figures shown above are sample demo pricing in Indian Rupees (INR).
+        </p>
+      </div>
+    </section>
+
+    <!-- Bottom CTA -->
+    <section class="section section-blush">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div>
+            <h2>Need Help Choosing The Right Budget?</h2>
+            <p>
+              Compare our three flexible packages or play with our interactive INR budget
+              calculator to estimate your event in seconds.
+            </p>
+          </div>
+          <div class="cta-actions">
+            <a href="packages.html#budget-calculator" class="btn btn-outline-light">Budget Calculator</a>
+            <a href="packages.html" class="btn btn-primary">Compare Packages</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Service Details Modal (populated dynamically by script.js) -->
+  <div class="modal-backdrop" id="serviceModal" role="dialog" aria-modal="true" aria-labelledby="modalServiceTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close service details">&times;</button>
+      <img id="modalServiceImg" src="images/service-wedding.jpg" alt="" class="modal-image" />
+      <div class="modal-content">
+        <span class="badge badge-gold" id="modalServiceCategory">Signature Celebration</span>
+        <h3 id="modalServiceTitle">Service Title</h3>
+        <p id="modalServiceDesc"></p>
+
+        <ul class="modal-features" id="modalServiceFeatures"></ul>
+
+        <div class="modal-footer">
+          <div>
+            <span class="form-hint" style="display:block;">Estimated Starting Fee</span>
+            <strong class="service-price" id="modalServicePrice" style="font-size: 1.15rem;"></strong>
+          </div>
+          <a href="booking.html" class="btn btn-primary" id="modalServiceBookBtn">Book This Service</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand">
+            <span class="brand-mark">E</span>
+            <span class="brand-text"><span class="brand-name">EventEase</span></span>
+          </a>
+          <p>
+            Plan Your Moments. We Make Them Memorable. Smart, stylish, and stress-free event
+            planning crafted for modern celebrations.
+          </p>
+          <span class="badge badge-gold">MCA Internship Demo Project</span>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="gallery.html">Event Gallery</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Planning Tools</h4>
+          <ul class="footer-links">
+            <li><a href="packages.html">Event Packages</a></li>
+            <li><a href="packages.html#budget-calculator">Budget Calculator</a></li>
+            <li><a href="booking.html">Book an Event</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-contact">
+          <h4>Demo Contact</h4>
+          <p>📧 hello@eventease-demo.example</p>
+          <p>📞 +91 98000 00000 (Demo)</p>
+          <p>📍 42 Harmony Avenue, Pune, MH (Demo)</p>
+          <p>🕒 Mon – Sat: 10:00 AM – 7:00 PM</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-year>2026</span> EventEase – Smart Event Planning &amp; Management.</span>
+        <span>Demo prices, reviews &amp; contact details shown for academic presentation.</span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+  <script src="js/script.js"></script>
+</body>
+</html>

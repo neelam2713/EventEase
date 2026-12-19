@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Packages &amp; Budget Calculator | EventEase – Smart Event Planning</title>
+  <meta
+    name="description"
+    content="Compare EventEase Basic, Premium, and Luxury event packages in INR and calculate your custom event budget interactively."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div class="nav-backdrop" id="navBackdrop"></div>
+
+  <!-- Shared Header -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand" aria-label="EventEase Home">
+        <span class="brand-mark">E</span>
+        <span class="brand-text">
+          <span class="brand-name">EventEase</span>
+          <span class="brand-tagline">Smart Event Planning</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="packages.html" class="nav-link active">Packages</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="booking.html" class="btn btn-primary btn-sm nav-mobile-cta">Book Now</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch to dark mode">☾</button>
+        <a href="booking.html" class="btn btn-primary btn-sm btn-book-nav">Book Now</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Banner -->
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Packages</span>
+        </nav>
+        <h1>Event Packages &amp; Budget Planner</h1>
+        <p>
+          Flexible packages crafted for intimate gatherings and grand celebrations, paired
+          with a live INR budget calculator.
+        </p>
+        <span class="demo-note">✦ Demo Pricing — All prices shown are sample figures in INR</span>
+      </div>
+    </section>
+
+    <!-- 3 Event Packages -->
+    <section class="section">
+      <div class="container">
+        <div class="grid grid-3">
+          <!-- Basic Package -->
+          <article class="package-card reveal">
+            <span class="package-tier">Essential</span>
+            <h3>Basic Package</h3>
+            <p>Ideal for intimate birthdays, baby showers, and cozy family gatherings.</p>
+            <div class="package-price">₹75,000</div>
+            <div class="package-price-note">Sample base fee • Up to 60 guests (Demo)</div>
+
+            <ul class="package-features">
+              <li><span class="tick">✓</span> Concept theme &amp; color palette consultation</li>
+              <li><span class="tick">✓</span> Standard floral or balloon backdrop styling</li>
+              <li><span class="tick">✓</span> Welcome signage &amp; basic table centerpieces</li>
+              <li><span class="tick">✓</span> Sound system &amp; ambient warm lighting</li>
+              <li><span class="tick">✓</span> 2 on-site event coordinators</li>
+              <li class="muted"><span class="tick">—</span> Full candid photography &amp; drone film</li>
+              <li class="muted"><span class="tick">—</span> Live artist / DJ entertainment stage</li>
+            </ul>
+
+            <a href="booking.html?package=Basic%20Package" class="btn btn-outline btn-block">
+              Book Package
+            </a>
+          </article>
+
+          <!-- Premium Package (Featured) -->
+          <article class="package-card featured reveal">
+            <span class="popular-ribbon">Most Popular</span>
+            <span class="package-tier">Elevated</span>
+            <h3>Premium Package</h3>
+            <p>Perfect for engagements, anniversaries, milestone birthdays &amp; corporate dinners.</p>
+            <div class="package-price">₹1,85,000</div>
+            <div class="package-price-note">Sample base fee • Up to 200 guests (Demo)</div>
+
+            <ul class="package-features">
+              <li><span class="tick">✓</span> Everything in Basic Package</li>
+              <li><span class="tick">✓</span> Custom designer stage &amp; luxury floral arch</li>
+              <li><span class="tick">✓</span> Fairy light canopy &amp; golden uplighting</li>
+              <li><span class="tick">✓</span> Gourmet catering coordination &amp; menu cards</li>
+              <li><span class="tick">✓</span> Candid photography team (1-day coverage)</li>
+              <li><span class="tick">✓</span> DJ / emcee or acoustic entertainment</li>
+              <li><span class="tick">✓</span> 5 dedicated on-site coordinators</li>
+            </ul>
+
+            <a href="booking.html?package=Premium%20Package" class="btn btn-primary btn-block">
+              Book Package
+            </a>
+          </article>
+
+          <!-- Luxury Package -->
+          <article class="package-card reveal">
+            <span class="package-tier">Grand Signature</span>
+            <h3>Luxury Package</h3>
+            <p>Designed for opulent multi-event weddings, grand receptions &amp; flagship galas.</p>
+            <div class="package-price">₹3,95,000</div>
+            <div class="package-price-note">Sample base fee • 200–600+ guests (Demo)</div>
+
+            <ul class="package-features">
+              <li><span class="tick">✓</span> Everything in Premium Package</li>
+              <li><span class="tick">✓</span> Bespoke chandelier &amp; silk mandap architecture</li>
+              <li><span class="tick">✓</span> Cinematic photo, video &amp; drone coverage</li>
+              <li><span class="tick">✓</span> Multi-course catering &amp; artisan dessert lounge</li>
+              <li><span class="tick">✓</span> Live band / celebrity artist coordination</li>
+              <li><span class="tick">✓</span> Guest RSVP, transport &amp; hospitality desk</li>
+              <li><span class="tick">✓</span> 10+ coordinators &amp; executive show caller</li>
+            </ul>
+
+            <a href="booking.html?package=Luxury%20Package" class="btn btn-dark btn-block">
+              Book Package
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Event Budget Calculator -->
+    <section class="section section-blush" id="budget-calculator">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Smart Planning Tool</span>
+          <h2>Interactive Event Budget Calculator</h2>
+          <p>
+            Adjust sliders and inputs below to dynamically estimate your event budget in
+            Indian Rupees (INR). When ready, send the estimate directly to your booking form.
+          </p>
+        </div>
+
+        <div class="calculator-wrapper">
+          <!-- Inputs Panel -->
+          <form class="calc-panel reveal" id="budgetCalculatorForm" onsubmit="return false;">
+            <div class="form-group">
+              <label for="calcEventType">Event Type</label>
+              <select id="calcEventType" class="form-control">
+                <option value="Wedding">Wedding (Base Planning: ₹1,50,000)</option>
+                <option value="Engagement Ceremony">Engagement Ceremony (Base Planning: ₹60,000)</option>
+                <option value="Birthday Party">Birthday Party (Base Planning: ₹25,000)</option>
+                <option value="Anniversary Celebration">Anniversary Celebration (Base Planning: ₹35,000)</option>
+                <option value="Corporate Event">Corporate Event (Base Planning: ₹85,000)</option>
+                <option value="Baby Shower">Baby Shower (Base Planning: ₹28,000)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <div class="range-header">
+                <label for="calcGuests">Number of Guests</label>
+                <span class="range-value" id="calcGuestsVal">150 guests</span>
+              </div>
+              <input type="range" id="calcGuests" min="20" max="600" step="10" value="150" />
+              <div class="form-hint">Slide between 20 and 600 guests.</div>
+            </div>
+
+            <div class="form-group">
+              <div class="range-header">
+                <label for="calcDecor">Decoration &amp; Florals Budget (INR)</label>
+                <span class="range-value" id="calcDecorVal">₹75,000</span>
+              </div>
+              <input type="range" id="calcDecor" min="15000" max="400000" step="5000" value="75000" />
+              <div class="form-hint">Stage styling, floral arches, drapes, centerpieces &amp; lighting.</div>
+            </div>
+
+            <div class="form-group">
+              <div class="range-header">
+                <label for="calcCatering">Catering Budget (Per Guest)</label>
+                <span class="range-value" id="calcCateringVal">₹1,400 / guest</span>
+              </div>
+              <input type="range" id="calcCatering" min="400" max="3500" step="50" value="1400" />
+              <div class="form-hint">Automatically multiplied by your selected guest count.</div>
+            </div>
+
+            <div class="form-group">
+              <div class="range-header">
+                <label for="calcPhoto">Photography &amp; Videography (INR)</label>
+                <span class="range-value" id="calcPhotoVal">₹45,000</span>
+              </div>
+              <input type="range" id="calcPhoto" min="0" max="250000" step="5000" value="45000" />
+              <div class="form-hint">Candid photos, highlights reel, albums &amp; optional drone film.</div>
+            </div>
+
+            <div class="form-group" style="margin-bottom: 0;">
+              <div class="range-header">
+                <label for="calcOther">Other Expenses (Entertainment, Gifts, Buffer)</label>
+                <span class="range-value" id="calcOtherVal">₹20,000</span>
+              </div>
+              <input type="range" id="calcOther" min="0" max="200000" step="5000" value="20000" />
+              <div class="form-hint">DJ, return favors, stationery, sound or contingency reserve.</div>
+            </div>
+          </form>
+
+          <!-- Live Estimate Summary Panel -->
+          <aside class="calc-summary reveal" aria-live="polite">
+            <h3>Estimated Total</h3>
+            <p>Demo calculation updated instantly in Indian Rupees.</p>
+
+            <div class="calc-total-box">
+              <span>Projected Grand Total</span>
+              <div class="calc-total-amount" id="calcTotal">₹0</div>
+              <div class="calc-per-guest" id="calcPerGuest">Approx. ₹0 per guest</div>
+            </div>
+
+            <!-- Proportional Stacked Cost Bar -->
+            <div class="budget-bar" aria-hidden="true">
+              <div class="bar-base" id="barBase"></div>
+              <div class="bar-decor" id="barDecor"></div>
+              <div class="bar-catering" id="barCatering"></div>
+              <div class="bar-photo" id="barPhoto"></div>
+              <div class="bar-other" id="barOther"></div>
+            </div>
+
+            <div class="calc-legend">
+              <span><i style="background:#ecd08f;"></i>Planning</span>
+              <span><i style="background:#e6a6b8;"></i>Decor</span>
+              <span><i style="background:#8cc4b0;"></i>Catering</span>
+              <span><i style="background:#b7a6df;"></i>Photo</span>
+              <span><i style="background:#e2a97e;"></i>Other</span>
+            </div>
+
+            <div class="calc-breakdown">
+              <div class="calc-row">
+                <span>Base Planning Fee</span>
+                <strong id="sumBase">₹0</strong>
+              </div>
+              <div class="calc-row">
+                <span>Decoration &amp; Florals</span>
+                <strong id="sumDecor">₹0</strong>
+              </div>
+              <div class="calc-row">
+                <span id="sumCateringDetail">Catering</span>
+                <strong id="sumCatering">₹0</strong>
+              </div>
+              <div class="calc-row">
+                <span>Photography</span>
+                <strong id="sumPhoto">₹0</strong>
+              </div>
+              <div class="calc-row" style="border-bottom: none; padding-bottom: 0;">
+                <span>Other Expenses</span>
+                <strong id="sumOther">₹0</strong>
+              </div>
+            </div>
+
+            <div class="calc-actions">
+              <button type="button" class="btn btn-primary btn-block" id="calcApplyBtn">
+                Proceed to Booking With Estimate
+              </button>
+              <button type="button" class="btn btn-outline-light btn-block btn-sm" id="calcResetBtn">
+                Reset Defaults
+              </button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand">
+            <span class="brand-mark">E</span>
+            <span class="brand-text"><span class="brand-name">EventEase</span></span>
+          </a>
+          <p>
+            Plan Your Moments. We Make Them Memorable. Smart, stylish, and stress-free event
+            planning crafted for modern celebrations.
+          </p>
+          <span class="badge badge-gold">MCA Internship Demo Project</span>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="gallery.html">Event Gallery</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Planning Tools</h4>
+          <ul class="footer-links">
+            <li><a href="packages.html">Event Packages</a></li>
+            <li><a href="packages.html#budget-calculator">Budget Calculator</a></li>
+            <li><a href="booking.html">Book an Event</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-contact">
+          <h4>Demo Contact</h4>
+          <p>📧 hello@eventease-demo.example</p>
+          <p>📞 +91 98000 00000 (Demo)</p>
+          <p>📍 42 Harmony Avenue, Pune, MH (Demo)</p>
+          <p>🕒 Mon – Sat: 10:00 AM – 7:00 PM</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-year>2026</span> EventEase – Smart Event Planning &amp; Management.</span>
+        <span>Demo prices, reviews &amp; contact details shown for academic presentation.</span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+  <script src="js/script.js"></script>
+  <script src="js/calculator.js"></script>
+</body>
+</html>

@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EventEase – Smart Event Planning &amp; Management</title>
+  <meta
+    name="description"
+    content="Plan Your Moments. We Make Them Memorable. EventEase crafts luxury weddings, birthdays, engagements, anniversaries, corporate events, and baby showers."
+  />
+
+  <!-- Google Fonts: Playfair Display (Headings) + Plus Jakarta Sans (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <!-- Navigation Backdrop (for mobile drawer) -->
+  <div class="nav-backdrop" id="navBackdrop"></div>
+
+  <!-- Shared Header / Navigation -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand" aria-label="EventEase Home">
+        <span class="brand-mark">E</span>
+        <span class="brand-text">
+          <span class="brand-name">EventEase</span>
+          <span class="brand-tagline">Smart Event Planning</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="packages.html" class="nav-link">Packages</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="booking.html" class="btn btn-primary btn-sm nav-mobile-cta">Book Now</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label="Switch to dark mode"
+          title="Switch to dark mode"
+        >
+          ☾
+        </button>
+        <a href="booking.html" class="btn btn-primary btn-sm btn-book-nav">Book Now</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="navLinks"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero Section -->
+    <section class="hero">
+      <img
+        src="images/hero-event.jpg"
+        alt="Luxury evening wedding reception hall styled with blush pink florals, cream drapes, and warm golden chandeliers"
+        class="hero-bg"
+      />
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-content">
+        <span class="hero-eyebrow">Plan Your Moments. We Make Them Memorable.</span>
+        <h1>Create Moments That <em>Last Forever</em></h1>
+        <p class="hero-lead">
+          EventEase blends timeless aesthetic design with smart planning tools. From intimate
+          gatherings to grand celebrations, we turn your vision into a seamless, unforgettable
+          experience.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="services.html" class="btn btn-primary">Explore Events</a>
+          <a href="booking.html" class="btn btn-outline-light">Book Now</a>
+        </div>
+
+        <div class="hero-highlights">
+          <div class="hero-highlight">
+            <strong>6+</strong>
+            <span>Signature Event Types</span>
+          </div>
+          <div class="hero-highlight">
+            <strong>100%</strong>
+            <span>Tailored Styling</span>
+          </div>
+          <div class="hero-highlight">
+            <strong>INR</strong>
+            <span>Instant Budget Planner</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Featured Events Section -->
+    <section class="section section-blush">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Featured Events</span>
+          <h2>Signature Celebrations Crafted With Grace</h2>
+          <p>
+            Every event deserves a distinct atmosphere. Explore our most loved planning
+            experiences tailored around your story, guest list, and budget.
+          </p>
+        </div>
+
+        <div class="grid grid-3">
+          <article class="card reveal">
+            <div class="card-img-wrap">
+              <img
+                src="images/service-wedding.jpg"
+                alt="Luxury wedding ceremony stage with blush pink roses and gold arches"
+              />
+              <span class="card-badge-float">Most Loved</span>
+            </div>
+            <div class="card-body">
+              <h3>Royal &amp; Modern Weddings</h3>
+              <p>
+                Thoughtfully styled mandaps, floral canopies, warm candlelight, and full
+                guest hospitality from welcome dinner to reception.
+              </p>
+              <div class="card-meta">
+                <span class="service-price">From ₹2,50,000*</span>
+                <a href="services.html" class="btn btn-outline btn-sm">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-img-wrap">
+              <img
+                src="images/service-engagement.jpg"
+                alt="Romantic outdoor twilight engagement arch with blush peonies and lanterns"
+              />
+              <span class="card-badge-float">Romantic</span>
+            </div>
+            <div class="card-body">
+              <h3>Engagement Ceremonies</h3>
+              <p>
+                Soft blush peonies, golden lanterns, and glowing fairy lights come together
+                for an intimate ring ceremony stage.
+              </p>
+              <div class="card-meta">
+                <span class="service-price">From ₹95,000*</span>
+                <a href="services.html" class="btn btn-outline btn-sm">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-img-wrap">
+              <img
+                src="images/service-corporate.jpg"
+                alt="Executive evening corporate gala banquet hall with gold uplighting"
+              />
+              <span class="card-badge-float">Executive</span>
+            </div>
+            <div class="card-body">
+              <h3>Corporate Galas &amp; Summits</h3>
+              <p>
+                Polished stage design, keynote AV production, guest registration, and refined
+                banquet dining for standout brand events.
+              </p>
+              <div class="card-meta">
+                <span class="service-price">From ₹1,40,000*</span>
+                <a href="services.html" class="btn btn-outline btn-sm">View Details</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="text-center mt-4 reveal">
+          <a href="services.html" class="btn btn-dark">View All 6 Event Services</a>
+          <p class="form-hint mt-1">*Indicative starting prices are demo values for MCA project presentation.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Statistics Band -->
+    <section class="stats-band" aria-label="EventEase Highlights">
+      <div class="container">
+        <div class="grid grid-4">
+          <div class="stat-item reveal">
+            <div class="stat-number" data-count-to="450" data-suffix="+">450+</div>
+            <div class="stat-label">Events Planned</div>
+            <div class="stat-sub">Demo Portfolio Metric</div>
+          </div>
+          <div class="stat-item reveal">
+            <div class="stat-number" data-count-to="98" data-suffix="%">98%</div>
+            <div class="stat-label">Happy Clients</div>
+            <div class="stat-sub">Demo Satisfaction Rate</div>
+          </div>
+          <div class="stat-item reveal">
+            <div class="stat-number" data-count-to="65" data-suffix="+">65+</div>
+            <div class="stat-label">Trusted Vendors</div>
+            <div class="stat-sub">Florals, Catering &amp; AV</div>
+          </div>
+          <div class="stat-item reveal">
+            <div class="stat-number" data-count-to="8" data-suffix=" Yrs">8 Yrs</div>
+            <div class="stat-label">Planning Expertise</div>
+            <div class="stat-sub">Demo Studio Profile</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Smart Planning Preview -->
+    <section class="section">
+      <div class="container">
+        <div class="split-grid">
+          <div class="about-media reveal">
+            <img
+              src="images/about-team.jpg"
+              alt="EventEase stylists arranging blush roses, fabric swatches, and gold table settings"
+            />
+            <div class="about-float-card">
+              <strong>Smart Tools</strong>
+              <span>Live INR Budget Estimator &amp; Instant Booking Ref</span>
+            </div>
+          </div>
+
+          <div class="about-content reveal">
+            <span class="section-eyebrow left">Why EventEase</span>
+            <h2>Effortless Planning Meets Editorial Design</h2>
+            <p>
+              Planning a celebration shouldn't feel overwhelming. EventEase brings curated
+              design packages, transparent cost estimation, and simple booking management
+              together in one calm, intuitive experience.
+            </p>
+            <p>
+              Compare our three flexible packages, adjust your guest count in our interactive
+              INR budget calculator, and reserve your preferred date in under two minutes.
+            </p>
+
+            <ul class="check-list">
+              <li>
+                <span class="check-icon">✓</span>
+                <span>Curated themes in blush, cream, gold &amp; timeless palettes</span>
+              </li>
+              <li>
+                <span class="check-icon">✓</span>
+                <span>Dynamic INR budget calculator with category breakdown</span>
+              </li>
+              <li>
+                <span class="check-icon">✓</span>
+                <span>Instant booking reference saved securely in localStorage</span>
+              </li>
+              <li>
+                <span class="check-icon">✓</span>
+                <span>Dedicated coordination across venues, decor &amp; catering</span>
+              </li>
+            </ul>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+              <a href="packages.html#budget-calculator" class="btn btn-primary">Try Budget Calculator</a>
+              <a href="about.html" class="btn btn-outline">About EventEase</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Customer Testimonials -->
+    <section class="section section-tint">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Client Stories</span>
+          <h2>Loved By Families &amp; Brands</h2>
+          <p>
+            Hear how EventEase turned milestone dreams into relaxed, joyful celebrations.
+          </p>
+          <span class="demo-note">✦ Demo Content — Sample Testimonials for Presentation</span>
+        </div>
+
+        <div class="grid grid-3">
+          <article class="testimonial-card reveal">
+            <div>
+              <div class="quote-stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="testimonial-text">
+                “EventEase transformed our wedding into a dream straight out of a magazine.
+                The blush and gold floral mandap left every guest speechless, and we stayed
+                right inside our planned budget.”
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">A</div>
+              <div class="author-info">
+                <strong>Aarav &amp; Meera Kulkarni</strong>
+                <span>Wedding Planning • Pune (Demo)</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <div>
+              <div class="quote-stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="testimonial-text">
+                “Our daughter's milestone birthday rooftop party felt effortless from start
+                to finish. The budget calculator helped us plan catering and decor before
+                even stepping into a meeting.”
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">P</div>
+              <div class="author-info">
+                <strong>Priya Nair</strong>
+                <span>Birthday Party • Bengaluru (Demo)</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <div>
+              <div class="quote-stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="testimonial-text">
+                “From stage lighting to seamless guest registration, the EventEase team
+                delivered our annual leadership gala with calm precision and refined visual
+                polish.”
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">R</div>
+              <div class="author-info">
+                <strong>Rohan Deshmukh</strong>
+                <span>Corporate Event • Mumbai (Demo)</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Bottom Call to Action -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div>
+            <h2>Ready To Plan Your Next Unforgettable Moment?</h2>
+            <p>
+              Estimate your event expenses instantly in Indian Rupees or reserve your date
+              with a personalized EventEase booking reference.
+            </p>
+          </div>
+          <div class="cta-actions">
+            <a href="packages.html#budget-calculator" class="btn btn-outline-light">Calculate Budget</a>
+            <a href="booking.html" class="btn btn-primary">Book Your Event</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand">
+            <span class="brand-mark">E</span>
+            <span class="brand-text">
+              <span class="brand-name">EventEase</span>
+            </span>
+          </a>
+          <p>
+            Plan Your Moments. We Make Them Memorable. Smart, stylish, and stress-free event
+            planning crafted for modern celebrations.
+          </p>
+          <span class="badge badge-gold">MCA Internship Demo Project</span>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="gallery.html">Event Gallery</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Planning Tools</h4>
+          <ul class="footer-links">
+            <li><a href="packages.html">Event Packages</a></li>
+            <li><a href="packages.html#budget-calculator">Budget Calculator</a></li>
+            <li><a href="booking.html">Book an Event</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-contact">
+          <h4>Demo Contact</h4>
+          <p>📧 hello@eventease-demo.example</p>
+          <p>📞 +91 98000 00000 (Demo)</p>
+          <p>📍 42 Harmony Avenue, Pune, MH (Demo)</p>
+          <p>🕒 Mon – Sat: 10:00 AM – 7:00 PM</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span data-year>2026</span> EventEase – Smart Event Planning &amp; Management.</span>
+        <span>Demo prices, reviews &amp; contact details shown for academic presentation.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top" title="Back to top">
+    ↑
+  </button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

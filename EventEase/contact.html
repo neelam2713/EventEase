@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | EventEase – Smart Event Planning &amp; Management</title>
+  <meta
+    name="description"
+    content="Reach out to EventEase for wedding, birthday, engagement, anniversary, corporate, and baby shower inquiries using our contact form."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div class="nav-backdrop" id="navBackdrop"></div>
+
+  <!-- Shared Header -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand" aria-label="EventEase Home">
+        <span class="brand-mark">E</span>
+        <span class="brand-text">
+          <span class="brand-name">EventEase</span>
+          <span class="brand-tagline">Smart Event Planning</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="packages.html" class="nav-link">Packages</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+        <a href="booking.html" class="btn btn-primary btn-sm nav-mobile-cta">Book Now</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch to dark mode">☾</button>
+        <a href="booking.html" class="btn btn-primary btn-sm btn-book-nav">Book Now</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Banner -->
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Contact Us</span>
+        </nav>
+        <h1>Get In Touch</h1>
+        <p>
+          Have a question about packages, custom floral styling, or upcoming dates? Send us a
+          note and let's start planning something memorable.
+        </p>
+        <span class="demo-note">✦ Demo Contact Details — Sample Information for Academic Presentation</span>
+      </div>
+    </section>
+
+    <!-- Contact Info + Form -->
+    <section class="section">
+      <div class="container">
+        <div class="contact-grid">
+          <!-- Left: Demo Contact Details & Socials -->
+          <div class="reveal">
+            <h2 style="font-size: 1.8rem; margin-bottom: 10px;">Studio Information</h2>
+            <p class="mb-3" style="font-size: 0.95rem;">
+              All phone numbers, emails, and addresses listed below are clearly marked demo
+              placeholders created for this MCA internship project.
+            </p>
+
+            <div class="contact-info-list">
+              <div class="contact-info-card">
+                <div class="contact-icon" aria-hidden="true">📧</div>
+                <div>
+                  <h4>Email Us (Demo)</h4>
+                  <p>hello@eventease-demo.example</p>
+                  <p class="form-hint">events@eventease-demo.example</p>
+                </div>
+              </div>
+
+              <div class="contact-info-card">
+                <div class="contact-icon" aria-hidden="true">📞</div>
+                <div>
+                  <h4>Call Us (Demo)</h4>
+                  <p>+91 98000 00000</p>
+                  <p class="form-hint">Mon – Sat: 10:00 AM – 7:00 PM IST</p>
+                </div>
+              </div>
+
+              <div class="contact-info-card">
+                <div class="contact-icon" aria-hidden="true">📍</div>
+                <div>
+                  <h4>Design Studio (Demo Address)</h4>
+                  <p>42 Harmony Avenue, Koregaon Park</p>
+                  <p class="form-hint">Pune, Maharashtra 411001, India (Demo)</p>
+                </div>
+              </div>
+            </div>
+
+            <h3 style="font-size: 1.2rem; margin-bottom: 12px;">Follow EventEase (Demo Links)</h3>
+            <div class="social-links">
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-pill">📸 Instagram</a>
+              <a href="https://pinterest.com" target="_blank" rel="noopener noreferrer" class="social-pill">📌 Pinterest</a>
+              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-pill">📘 Facebook</a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-pill">💼 LinkedIn</a>
+            </div>
+          </div>
+
+          <!-- Right: Contact Form -->
+          <div class="form-card reveal">
+            <h2 style="font-size: 1.75rem; margin-bottom: 6px;">Send Us a Message</h2>
+            <p class="mb-3" style="font-size: 0.94rem;">
+              Fill out the form below. Messages are validated and stored locally for demo preview.
+            </p>
+
+            <form id="contactForm" novalidate>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="contactName">Your Name <span class="req">*</span></label>
+                  <input
+                    type="text"
+                    id="contactName"
+                    name="contactName"
+                    class="form-control"
+                    placeholder="e.g., Kabir Mehta"
+                    required
+                  />
+                  <span class="field-error" data-error-for="contactName"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="contactEmail">Email Address <span class="req">*</span></label>
+                  <input
+                    type="email"
+                    id="contactEmail"
+                    name="contactEmail"
+                    class="form-control"
+                    placeholder="e.g., kabir@example.com"
+                    required
+                  />
+                  <span class="field-error" data-error-for="contactEmail"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="contactPhone">Phone Number (Optional)</label>
+                  <input
+                    type="tel"
+                    id="contactPhone"
+                    name="contactPhone"
+                    class="form-control"
+                    placeholder="+91 98765 43210"
+                  />
+                  <span class="field-error" data-error-for="contactPhone"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="contactSubject">Subject <span class="req">*</span></label>
+                  <select id="contactSubject" name="contactSubject" class="form-control" required>
+                    <option value="">-- Choose Topic --</option>
+                    <option value="Wedding Inquiry">Wedding Inquiry</option>
+                    <option value="Corporate Event">Corporate Event</option>
+                    <option value="Custom Package">Custom Package Quote</option>
+                    <option value="Vendor Collaboration">Vendor Collaboration</option>
+                    <option value="General Question">General Question</option>
+                  </select>
+                  <span class="field-error" data-error-for="contactSubject"></span>
+                </div>
+
+                <div class="form-group full">
+                  <label for="contactMessage">Message <span class="req">*</span></label>
+                  <textarea
+                    id="contactMessage"
+                    name="contactMessage"
+                    class="form-control"
+                    placeholder="Tell us about your event date, venue ideas, or any questions..."
+                    required
+                  ></textarea>
+                  <span class="field-error" data-error-for="contactMessage"></span>
+                </div>
+              </div>
+
+              <div style="margin-top: 24px; display: flex; flex-wrap: wrap; gap: 12px;">
+                <button type="submit" class="btn btn-primary">Send Message</button>
+                <a href="booking.html" class="btn btn-outline">Go to Full Booking Form</a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Map Placeholder Section -->
+    <section class="section section-blush">
+      <div class="container">
+        <div class="section-header reveal" style="margin-bottom: 32px;">
+          <span class="section-eyebrow">Location Map</span>
+          <h2>Visit Our Design Studio</h2>
+          <p>Offline-friendly map placeholder representing EventEase's demo studio location.</p>
+        </div>
+
+        <div class="map-placeholder reveal" role="region" aria-label="Studio map placeholder">
+          <div class="map-pin-card">
+            <div class="map-pin" aria-hidden="true">📍</div>
+            <h3 style="margin-bottom: 8px;">EventEase Studio (Demo Pin)</h3>
+            <p style="font-size: 0.92rem; margin-bottom: 16px;">
+              42 Harmony Avenue, Koregaon Park, Pune, Maharashtra 411001, India.
+              (Interactive map placeholder — no external map API key required.)
+            </p>
+            <a href="booking.html" class="btn btn-primary btn-sm">Schedule a Demo Consultation</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand">
+            <span class="brand-mark">E</span>
+            <span class="brand-text"><span class="brand-name">EventEase</span></span>
+          </a>
+          <p>
+            Plan Your Moments. We Make Them Memorable. Smart, stylish, and stress-free event
+            planning crafted for modern celebrations.
+          </p>
+          <span class="badge badge-gold">MCA Internship Demo Project</span>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="gallery.html">Event Gallery</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Planning Tools</h4>
+          <ul class="footer-links">
+            <li><a href="packages.html">Event Packages</a></li>
+            <li><a href="packages.html#budget-calculator">Budget Calculator</a></li>
+            <li><a href="booking.html">Book an Event</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-contact">
+          <h4>Demo Contact</h4>
+          <p>📧 hello@eventease-demo.example</p>
+          <p>📞 +91 98000 00000 (Demo)</p>
+          <p>📍 42 Harmony Avenue, Pune, MH (Demo)</p>
+          <p>🕒 Mon – Sat: 10:00 AM – 7:00 PM</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-year>2026</span> EventEase – Smart Event Planning &amp; Management.</span>
+        <span>Demo prices, reviews &amp; contact details shown for academic presentation.</span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+  <script src="js/script.js"></script>
+</body>
+</html>
